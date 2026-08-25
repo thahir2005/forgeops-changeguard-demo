@@ -5,7 +5,7 @@ metadata:
   name: payment-api
 
 spec:
-  replicas: 3
+  replicas: 1
 
   selector:
     matchLabels:
@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
         - name: payment-api
-          image: payment-api:v1.4
+          image: payment-api:v1.5
 
           resources:
             requests:
@@ -27,5 +27,5 @@ spec:
               memory: "1Gi"
 
             limits:
-              cpu: "500m"
-              memory: "2Gi"
+              cpu: "100m"
+              memory: "512Mi"

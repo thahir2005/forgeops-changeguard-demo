@@ -15,7 +15,7 @@ provider "aws" {
 
 resource "aws_instance" "app" {
   ami           = "ami-example"
-  instance_type = "t3.medium"
+  instance_type = "t3.2xlarge"
 
   tags = {
     Name = "forgeops-demo-app"
